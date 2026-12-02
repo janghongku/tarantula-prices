@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T00:46:46",
+  "updated_at": "2026-12-02T09:54:32",
   "channels": {
-    "자사몰": "2026-12-01T00:46:46",
+    "자사몰": "2026-12-02T09:54:32",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -15892,7 +15892,8 @@
       "channel": "자사몰",
       "name": "과테말라 타이거럼프 유체 / Davus pentaloris",
       "price": 12000,
-      "url": "https://tarancenter.com/product/과테말라-타이거럼프-유체-davus-pentaloris/1347/category/51/display/1/"
+      "url": "https://tarancenter.com/product/과테말라-타이거럼프-유체-davus-pentaloris/1347/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -16107,7 +16108,8 @@
       "channel": "자사몰",
       "name": "넨뎁 어스 타이거 유체(대) / Cyriopagopus Sp. \"Nhen dep\"",
       "price": 35000,
-      "url": "https://tarancenter.com/product/넨뎁-어스-타이거-유체대-cyriopagopus-sp-nhen-dep/600/category/51/display/1/"
+      "url": "https://tarancenter.com/product/넨뎁-어스-타이거-유체대-cyriopagopus-sp-nhen-dep/600/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -16829,7 +16831,8 @@
       "channel": "자사몰",
       "name": "버미즈브라운 유체 (대) / Chilobrachys andersoni",
       "price": 10000,
-      "url": "https://tarancenter.com/product/버미즈브라운-유체-대-chilobrachys-andersoni/614/category/51/display/1/"
+      "url": "https://tarancenter.com/product/버미즈브라운-유체-대-chilobrachys-andersoni/614/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -17086,9 +17089,20 @@
       "vendor": "타란센터",
       "channel": "자사몰",
       "name": "볼리비안 스틸리 블루 \"빅블랙\" 유체 / Pamphobeteus Cf. Antinous \"Big black\"",
-      "price": 60000,
+      "price": 70000,
       "url": "https://tarancenter.com/product/볼리비안-스틸리-블루-빅블랙-유체-pamphobeteus-cf-antinous-big-black/1443/category/51/display/1/",
-      "soldout": true
+      "prev": 60000,
+      "changed_on": "2026-12-02",
+      "hist": [
+        [
+          "2026-06-02",
+          60000
+        ],
+        [
+          "2026-12-02",
+          70000
+        ]
+      ]
     },
     {
       "vendor": "타란센터",
@@ -17567,7 +17581,8 @@
       "channel": "자사몰",
       "name": "세리코펠마 Sp. \"다리엔\" 유체(대) / Sericopelma Sp. \"Darien\"",
       "price": 50000,
-      "url": "https://tarancenter.com/product/세리코펠마-sp-다리엔-유체대-sericopelma-sp-darien/911/category/51/display/1/"
+      "url": "https://tarancenter.com/product/세리코펠마-sp-다리엔-유체대-sericopelma-sp-darien/911/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -17673,8 +17688,7 @@
       "channel": "자사몰",
       "name": "수마트라 어스타이거 유체 / Omothymus Sp. \"Sumatran tiger\"",
       "price": 45000,
-      "url": "https://tarancenter.com/product/수마트라-어스타이거-유체-omothymus-sp-sumatran-tiger/1336/category/51/display/1/",
-      "soldout": true
+      "url": "https://tarancenter.com/product/수마트라-어스타이거-유체-omothymus-sp-sumatran-tiger/1336/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -17696,9 +17710,20 @@
       "vendor": "타란센터",
       "channel": "자사몰",
       "name": "술라웨시 블랙 어스타이거 유체 / Phormingochilus carpenteri",
-      "price": 30000,
+      "price": 35000,
       "url": "https://tarancenter.com/product/술라웨시-블랙-어스타이거-유체-phormingochilus-carpenteri/1321/category/51/display/1/",
-      "soldout": true
+      "prev": 30000,
+      "changed_on": "2026-12-02",
+      "hist": [
+        [
+          "2026-06-02",
+          30000
+        ],
+        [
+          "2026-12-02",
+          35000
+        ]
+      ]
     },
     {
       "vendor": "타란센터",
@@ -18060,6 +18085,13 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
+      "name": "야수니 트리스파이더 유체 / Tapinauchenius sp. \"Yasuni\"",
+      "price": 35000,
+      "url": "https://tarancenter.com/product/야수니-트리스파이더-유체-tapinauchenius-sp-yasuni/1748/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
       "name": "어셈 BCF (ex. 테테) 유체 / Pterinochilus murinus \"BCF\" (North Mozambique/Tete)",
       "price": 18000,
       "url": "https://tarancenter.com/product/어셈-bcf-ex-테테-유체-pterinochilus-murinus-bcf-north-mozambiquetete/1345/category/51/display/1/"
@@ -18280,7 +18312,8 @@
       "channel": "자사몰",
       "name": "오르니톡토니나이 Sp. \"다미\" 유체 / Ornithoctoninae Sp. \"Da Mi”",
       "price": 25000,
-      "url": "https://tarancenter.com/product/오르니톡토니나이-sp-다미-유체-ornithoctoninae-sp-da-mi/1236/category/51/display/1/"
+      "url": "https://tarancenter.com/product/오르니톡토니나이-sp-다미-유체-ornithoctoninae-sp-da-mi/1236/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -19257,6 +19290,13 @@
       "vendor": "타란센터",
       "channel": "자사몰",
       "name": "테라포시다에 Sp. \"만다린\" 유체 / Theraposidae sp. \"Mandarín\"",
+      "price": 60000,
+      "url": "https://tarancenter.com/product/테라포시다에-sp-만다린-유체-theraposidae-sp-mandarín/1746/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "테라포시다에 Sp. \"만다린\" 유체 / Theraposidae sp. \"Mandarín\"",
       "price": 85000,
       "url": "https://tarancenter.com/product/테라포시다에-sp-만다린-유체-theraposidae-sp-mandarín/926/category/51/display/1/",
       "soldout": true
@@ -19617,6 +19657,20 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
+      "name": "팜포베테우스 sp. \"에콰도르 퍼플\" 유체 / Pamphobeteus sp. \"Ecuador purple\"",
+      "price": 35000,
+      "url": "https://tarancenter.com/product/팜포베테우스-sp-에콰도르-퍼플-유체-pamphobeteus-sp-ecuador-purple/1747/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "팜포베테우스 Sp. \"우스치\" 유체 / Pamphobeteus sp. \"Wuschig\"",
+      "price": 100000,
+      "url": "https://tarancenter.com/product/팜포베테우스-sp-우스치-유체-pamphobeteus-sp-wuschig/1749/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
       "name": "팜포베테우스 Sp. \"카스카다\" 15cm+ 준성체 암컷 / Pamphobeteus Sp. \"Cascada\"",
       "price": 120000,
       "url": "https://tarancenter.com/product/팜포베테우스-sp-카스카다-15cm-준성체-암컷-pamphobeteus-sp-cascada/1161/category/51/display/1/",
@@ -19844,9 +19898,20 @@
       "vendor": "타란센터",
       "channel": "자사몰",
       "name": "포르밍고칠루스 Sp. \"사바레드\" 유체 / Phormingochilus Sp. \"Sabah red\"",
-      "price": 95000,
+      "price": 40000,
       "url": "https://tarancenter.com/product/포르밍고칠루스-sp-사바레드-유체-phormingochilus-sp-sabah-red/1411/category/51/display/1/",
-      "soldout": true
+      "prev": 95000,
+      "changed_on": "2026-12-02",
+      "hist": [
+        [
+          "2026-06-02",
+          95000
+        ],
+        [
+          "2026-12-02",
+          40000
+        ]
+      ]
     },
     {
       "vendor": "타란센터",
@@ -19876,9 +19941,20 @@
       "vendor": "타란센터",
       "channel": "자사몰",
       "name": "포르밍고칠루스 펜넬헤울렛티 타이거 유체 / Phormingochilus pennellhewletti",
-      "price": 95000,
+      "price": 80000,
       "url": "https://tarancenter.com/product/포르밍고칠루스-펜넬헤울렛티-타이거-유체-phormingochilus-pennellhewletti/1089/category/51/display/1/",
-      "soldout": true
+      "prev": 95000,
+      "changed_on": "2026-12-02",
+      "hist": [
+        [
+          "2026-06-02",
+          95000
+        ],
+        [
+          "2026-12-02",
+          80000
+        ]
+      ]
     },
     {
       "vendor": "타란센터",
@@ -21548,7 +21624,8 @@
       "channel": "자사몰",
       "name": "스켈레톤 유체  [※일반택배 불가 : 소량 남아서 매장방문 입양만 가능]",
       "price": 50000,
-      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가-소량-남아서-매장방문-입양만-가능/212/category/66/display/1/"
+      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가-소량-남아서-매장방문-입양만-가능/212/category/66/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -22860,8 +22937,7 @@
       "channel": "자사몰",
       "name": "펌킨패치'스몰' 유체",
       "price": 25000,
-      "url": "https://tarantulakorea.com/product/펌킨패치스몰-유체/621/category/24/display/1/",
-      "soldout": true
+      "url": "https://tarantulakorea.com/product/펌킨패치스몰-유체/621/category/24/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
