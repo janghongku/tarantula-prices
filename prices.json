@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T14:16:23",
+  "updated_at": "2026-12-04T12:21:42",
   "channels": {
-    "자사몰": "2026-12-03T14:16:23",
+    "자사몰": "2026-12-04T12:21:42",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -9662,7 +9662,8 @@
       "channel": "자사몰",
       "name": "도미니칸 스틸리블루 \"골드 카라팍스\" / 유체",
       "price": 25000,
-      "url": "https://theraphosidae.co.kr/product/도미니칸-스틸리블루-골드-카라팍스-유체/2121/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/도미니칸-스틸리블루-골드-카라팍스-유체/2121/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -20524,13 +20525,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "그람모스톨라 바코니 준성체 암컷",
-      "price": 250000,
-      "url": "https://tarantulakorea.com/product/그람모스톨라-바코니-준성체-암컷/720/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "그람솔라 안트라키나 유체",
       "price": 45000,
       "url": "https://tarantulakorea.com/product/그람솔라-안트라키나-유체/708/category/24/display/1/"
@@ -20968,14 +20962,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "말레이시안 어스타이거 '네게리셈빌란' 유체",
-      "price": 45000,
-      "url": "https://tarantulakorea.com/product/말레이시안-어스타이거-네게리셈빌란-유체/545/category/67/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "말레이시안 지구 타이거 '말지타' 유체",
       "price": 25000,
       "url": "https://tarantulakorea.com/product/말레이시안-지구-타이거-말지타-유체/108/category/67/display/1/"
@@ -21269,14 +21255,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "브라질리안 블랙 유체 특대",
-      "price": 65000,
-      "url": "https://tarantulakorea.com/product/브라질리안-블랙-유체-특대/477/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "브라질리안 쥬얼 유체",
       "price": 140000,
       "url": "https://tarantulakorea.com/product/브라질리안-쥬얼-유체/436/category/67/display/1/"
@@ -21327,6 +21305,7 @@
       "name": "브릭레드 핑크토 '비케고이 에콰도르' 유체",
       "price": 40000,
       "url": "https://tarantulakorea.com/product/브릭레드-핑크토-비케고이-에콰도르-유체/540/category/67/display/1/",
+      "soldout": true,
       "prev": 45000,
       "changed_on": "2026-09-02",
       "hist": [
@@ -21373,14 +21352,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "블론디 골리앗 유체",
-      "price": 95000,
-      "url": "https://tarantulakorea.com/product/블론디-골리앗-유체/392/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "블루보틀 유체 대",
       "price": 55000,
       "url": "https://tarantulakorea.com/product/블루보틀-유체-대/409/category/24/display/1/",
@@ -21403,14 +21374,6 @@
       "name": "블루제브라 '니카라과' 유체",
       "price": 25000,
       "url": "https://tarantulakorea.com/product/블루제브라-니카라과-유체/452/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "블루팽 스켈레톤 유체 [※일반택배 불가 : 소량 남아서 매장방문 입양만 가능]",
-      "price": 50000,
-      "url": "https://tarantulakorea.com/product/블루팽-스켈레톤-유체-일반택배-불가-소량-남아서-매장방문-입양만-가능/250/category/66/display/1/",
-      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -21622,14 +21585,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "스켈레톤 유체  [※일반택배 불가 : 소량 남아서 매장방문 입양만 가능]",
-      "price": 50000,
-      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가-소량-남아서-매장방문-입양만-가능/212/category/66/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "스트레이트 혼드 바분 유체",
       "price": 5000,
       "url": "https://tarantulakorea.com/product/스트레이트-혼드-바분-유체/86/category/66/display/1/"
@@ -21723,25 +21678,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "아마조니카 핑크토'마나우스'  유체",
-      "price": 40000,
-      "url": "https://tarantulakorea.com/product/아마조니카-핑크토마나우스-유체/279/category/67/display/1/",
-      "prev": 35000,
-      "changed_on": "2026-11-07",
-      "hist": [
-        [
-          "2026-07-20",
-          35000
-        ],
-        [
-          "2026-11-07",
-          40000
-        ]
-      ]
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "아이보리 오너멘탈'로우랜드' 바라 유체",
       "price": 50000,
       "url": "https://tarantulakorea.com/product/아이보리-오너멘탈로우랜드-바라-유체/507/category/67/display/1/",
@@ -21815,13 +21751,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "아프리카 스타우트렉 바분",
-      "price": 65000,
-      "url": "https://tarantulakorea.com/product/아프리카-스타우트렉-바분/625/category/66/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "아프리카 혼드바분 유체",
       "price": 3500,
       "url": "https://tarantulakorea.com/product/아프리카-혼드바분-유체/85/category/66/display/1/"
@@ -21839,14 +21768,6 @@
       "name": "안티쿠나 spec. 에르두아 유체",
       "price": 105000,
       "url": "https://tarantulakorea.com/product/안티쿠나-spec-에르두아-유체/740/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "안틸레스 핑크토 유체 대 잔여 : 2마리",
-      "price": 22000,
-      "url": "https://tarantulakorea.com/product/안틸레스-핑크토-유체-대-잔여-2마리/441/category/67/display/1/",
-      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -21931,14 +21852,6 @@
       "name": "에콰도르 드워프 유체",
       "price": 20000,
       "url": "https://tarantulakorea.com/product/에콰도르-드워프-유체/403/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "에콰도리안 퍼플 핑크토 유체",
-      "price": 35000,
-      "url": "https://tarantulakorea.com/product/에콰도리안-퍼플-핑크토-유체/157/category/67/display/1/",
-      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -22331,22 +22244,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "콜롬비아 '썬버스트' 유체 대",
-      "price": 325000,
-      "url": "https://tarantulakorea.com/product/콜롬비아-썬버스트-유체-대/783/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "콜롬비아 '썬버스트' 유체 대",
-      "price": 325000,
-      "url": "https://tarantulakorea.com/product/콜롬비아-썬버스트-유체-대/783/category/24/display/2/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "쿠르즈하르 유체",
       "price": 23000,
       "url": "https://tarantulakorea.com/product/쿠르즈하르-유체/657/category/24/display/1/"
@@ -22469,6 +22366,13 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
+      "name": "크세 인터메디아 '투르히오' 유체",
+      "price": 100000,
+      "url": "https://tarantulakorea.com/product/크세-인터메디아-투르히오-유체/776/category/24/display/2/"
+    },
+    {
+      "vendor": "타란툴라코리아",
+      "channel": "자사몰",
       "name": "크세 테네브리스 유체",
       "price": 95000,
       "url": "https://tarantulakorea.com/product/크세-테네브리스-유체/261/category/24/display/1/",
@@ -22501,14 +22405,6 @@
       "name": "킬로 사이욕 유체",
       "price": 25000,
       "url": "https://tarantulakorea.com/product/킬로-사이욕-유체/670/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "킬로브라키스 spec. \"트로피칼 블루\" 유체",
-      "price": 220000,
-      "url": "https://tarantulakorea.com/product/킬로브라키스-spec-트로피칼-블루-유체/777/category/66/display/1/",
-      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -22684,13 +22580,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "토노네그로 유체",
-      "price": 65000,
-      "url": "https://tarantulakorea.com/product/토노네그로-유체/531/category/67/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "트릭소펠마 spec. 세비야",
       "price": 55000,
       "url": "https://tarantulakorea.com/product/트릭소펠마-spec-세비야/130/category/24/display/1/"
@@ -22747,14 +22636,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "파나마핑크 유체",
-      "price": 125000,
-      "url": "https://tarantulakorea.com/product/파나마핑크-유체/429/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "파이어리 유체",
       "price": 5000,
       "url": "https://tarantulakorea.com/product/파이어리-유체/129/category/24/display/1/"
@@ -22779,13 +22660,6 @@
       "name": "팜포베테우스 spec. \"다크\" 유체",
       "price": 55000,
       "url": "https://tarantulakorea.com/product/팜포베테우스-spec-다크-유체/722/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "팜포베테우스 spec. 미라도르 유체",
-      "price": 68000,
-      "url": "https://tarantulakorea.com/product/팜포베테우스-spec-미라도르-유체/724/category/24/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
@@ -22911,26 +22785,6 @@
       "name": "퍼플트리스파이더 유체",
       "price": 15000,
       "url": "https://tarantulakorea.com/product/퍼플트리스파이더-유체/418/category/67/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "펌킨패치'라지' 유체",
-      "price": 25000,
-      "url": "https://tarantulakorea.com/product/펌킨패치라지-유체/211/category/24/display/1/",
-      "soldout": true,
-      "prev": 22000,
-      "changed_on": "2026-11-02",
-      "hist": [
-        [
-          "2026-07-28",
-          22000
-        ],
-        [
-          "2026-11-02",
-          25000
-        ]
-      ]
     },
     {
       "vendor": "타란툴라코리아",
