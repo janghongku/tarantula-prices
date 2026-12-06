@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T05:11:15",
+  "updated_at": "2026-12-06T19:44:21",
   "channels": {
-    "자사몰": "2026-12-06T05:11:15",
+    "자사몰": "2026-12-06T19:44:21",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -19255,7 +19255,8 @@
       "channel": "자사몰",
       "name": "타일랜드 블랙 '빅블랙' 10~13cm+ 준성체 암컷 / Cyriopagopus minax \"Big black\"",
       "price": 60000,
-      "url": "https://tarancenter.com/product/타일랜드-블랙-빅블랙-1013cm-준성체-암컷-cyriopagopus-minax-big-black/1452/category/51/display/1/"
+      "url": "https://tarancenter.com/product/타일랜드-블랙-빅블랙-1013cm-준성체-암컷-cyriopagopus-minax-big-black/1452/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -21991,16 +21992,18 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "이매니즈 '롱헤어 타입' 유체",
+      "name": "이매니즈 '롱헤어 타입' 유체  [12월말 재입고 예정]",
       "price": 80000,
-      "url": "https://tarantulakorea.com/product/이매니즈-롱헤어-타입-유체/536/category/24/display/1/"
+      "url": "https://tarantulakorea.com/product/이매니즈-롱헤어-타입-유체-12월말-재입고-예정/536/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "이매니즈 '블랙파이어' 유체",
+      "name": "이매니즈 '블랙파이어' 유체 [12월말 재입고 예정]",
       "price": 80000,
-      "url": "https://tarantulakorea.com/product/이매니즈-블랙파이어-유체/343/category/24/display/1/"
+      "url": "https://tarantulakorea.com/product/이매니즈-블랙파이어-유체-12월말-재입고-예정/343/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
