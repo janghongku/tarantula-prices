@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T01:02:59",
+  "updated_at": "2026-12-08T22:54:00",
   "channels": {
-    "자사몰": "2026-12-08T01:02:59",
+    "자사몰": "2026-12-08T22:54:00",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -9280,38 +9280,6 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "골리앗 버드이터 (버건디) / 15cm+-.암",
-      "price": 320000,
-      "url": "https://theraphosidae.co.kr/product/골리앗-버드이터-버건디-15cm-암/191/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "골리앗 버드이터 (버건디) / 18~20cm.암",
-      "price": 380000,
-      "url": "https://theraphosidae.co.kr/product/골리앗-버드이터-버건디-1820cm암/192/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "골리앗 버드이터 (버건디) / 18cm+-.한쌍",
-      "price": 450000,
-      "url": "https://theraphosidae.co.kr/product/골리앗-버드이터-버건디-18cm-한쌍/193/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "골리앗 버드이터 (버건디) / 18cm+.한쌍",
-      "price": 450000,
-      "url": "https://theraphosidae.co.kr/product/골리앗-버드이터-버건디-18cm한쌍/146/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
       "name": "골리앗 스트라이프 렉 / 유체",
       "price": 38000,
       "url": "https://theraphosidae.co.kr/product/골리앗-스트라이프-렉-유체/1735/category/24/display/1/",
@@ -9344,34 +9312,9 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "과테말라 타이거럼프 / 스파이더 링",
+      "name": "과테말란 타이거럼프 / 유체",
       "price": 12000,
-      "url": "https://theraphosidae.co.kr/product/과테말라-타이거럼프-스파이더-링/804/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "과테말라 타이거럼프 / 유체",
-      "price": 18000,
-      "url": "https://theraphosidae.co.kr/product/과테말라-타이거럼프-유체/1221/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "과테말란 타이거럼프 / 유체",
-      "price": 15000,
-      "url": "https://theraphosidae.co.kr/product/과테말란-타이거럼프-유체/1947/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "과테말란 타이거럼프 / 유체",
-      "price": 15000,
-      "url": "https://theraphosidae.co.kr/product/과테말란-타이거럼프-유체/883/category/24/display/1/",
-      "soldout": true
+      "url": "https://theraphosidae.co.kr/product/과테말란-타이거럼프-유체/2151/category/24/display/1/"
     },
     {
       "vendor": "거미랑",
@@ -10482,34 +10425,9 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "버건디 골리앗 버드이터 / 6-7cm+-.한쌍",
-      "price": 200000,
-      "url": "https://theraphosidae.co.kr/product/버건디-골리앗-버드이터-6-7cm-한쌍/1438/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "버건디 골리앗 버드이터 / 9cm+-.한쌍",
-      "price": 240000,
-      "url": "https://theraphosidae.co.kr/product/버건디-골리앗-버드이터-9cm-한쌍/1092/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "버건디 골리앗 버드이터 / 유체 *1탈피 유체 재입",
-      "price": 80000,
-      "url": "https://theraphosidae.co.kr/product/버건디-골리앗-버드이터-유체-1탈피-유체-재입/1239/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "버건디 골리앗 버드이터 / 유체(대)",
-      "price": 85000,
-      "url": "https://theraphosidae.co.kr/product/버건디-골리앗-버드이터-유체대/806/category/24/display/1/",
-      "soldout": true
+      "name": "버건디 골리앗 버드이터 / 유체 *일반택배 불가상품",
+      "price": 95000,
+      "url": "https://theraphosidae.co.kr/product/버건디-골리앗-버드이터-유체-일반택배-불가상품/2153/category/24/display/1/"
     },
     {
       "vendor": "거미랑",
@@ -11076,9 +10994,9 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "블론디 골리앗 버드이터 / 유체",
+      "name": "블론디 골리앗 버드이터 / 유체 *일반택배 불가상품",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체/2128/category/24/display/1/",
+      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체-일반택배-불가상품/2128/category/24/display/1/",
       "soldout": true
     },
     {
@@ -12080,9 +11998,9 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "안카스하 픽타 / 유체",
-      "price": 65000,
-      "url": "https://theraphosidae.co.kr/product/안카스하-픽타-유체/1825/category/24/display/1/"
+      "name": "안카스하 픽타 / 아성체+(5-7탈피+-)",
+      "price": 48000,
+      "url": "https://theraphosidae.co.kr/product/안카스하-픽타-아성체5-7탈피/2152/category/24/display/1/"
     },
     {
       "vendor": "거미랑",
@@ -14946,17 +14864,9 @@
     {
       "vendor": "거미랑",
       "channel": "자사몰",
-      "name": "페루비안 블론드 / 유체",
-      "price": 50000,
-      "url": "https://theraphosidae.co.kr/product/페루비안-블론드-유체/1263/category/24/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "거미랑",
-      "channel": "자사몰",
-      "name": "페루비안 블론드 / 유체",
-      "price": 35000,
-      "url": "https://theraphosidae.co.kr/product/페루비안-블론드-유체/1805/category/24/display/1/"
+      "name": "페루비안 블론드 / 아성체(5-7탈피+-)",
+      "price": 45000,
+      "url": "https://theraphosidae.co.kr/product/페루비안-블론드-아성체5-7탈피/2150/category/24/display/1/"
     },
     {
       "vendor": "거미랑",
@@ -15774,13 +15684,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "골든 그레이 버드이터 유체 / Phormictopus auratus",
-      "price": 15000,
-      "url": "https://tarancenter.com/product/골든-그레이-버드이터-유체-phormictopus-auratus/1631/category/51/display/1/"
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "골든 블루렉 바분 유체 / Harpactira pulchripes",
       "price": 25000,
       "url": "https://tarancenter.com/product/골든-블루렉-바분-유체-harpactira-pulchripes/1304/category/51/display/1/",
@@ -15833,6 +15736,13 @@
       "price": 15000,
       "url": "https://tarancenter.com/product/골든그레이-버드이터-유체-phormictopus-auratus/1090/category/51/display/1/",
       "soldout": true
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "골든그레이 버드이터 유체 / Phormictopus auratus",
+      "price": 15000,
+      "url": "https://tarancenter.com/product/골든그레이-버드이터-유체-phormictopus-auratus/1631/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -16290,7 +16200,8 @@
       "channel": "자사몰",
       "name": "라시오도라 실버백 유체 /  Lasiodora subcanens",
       "price": 15000,
-      "url": "https://tarancenter.com/product/라시오도라-실버백-유체-lasiodora-subcanens/1290/category/51/display/1/"
+      "url": "https://tarancenter.com/product/라시오도라-실버백-유체-lasiodora-subcanens/1290/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -16313,7 +16224,8 @@
       "channel": "자사몰",
       "name": "럼동 타이거 유체 / Cyriopagopus Sp. \"Lam dong\"",
       "price": 18000,
-      "url": "https://tarancenter.com/product/럼동-타이거-유체-cyriopagopus-sp-lam-dong/1024/category/51/display/1/"
+      "url": "https://tarancenter.com/product/럼동-타이거-유체-cyriopagopus-sp-lam-dong/1024/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -16979,7 +16891,8 @@
       "channel": "자사몰",
       "name": "벤듈라 어스 타이거 유체 / Ornithoctoninae Sp. \"Vendula\"",
       "price": 25000,
-      "url": "https://tarancenter.com/product/벤듈라-어스-타이거-유체-ornithoctoninae-sp-vendula/1084/category/51/display/1/"
+      "url": "https://tarancenter.com/product/벤듈라-어스-타이거-유체-ornithoctoninae-sp-vendula/1084/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -17126,7 +17039,8 @@
       "channel": "자사몰",
       "name": "볼리비안 핑크 (ex. 차코나) 유체 / Acanthoscurria chacoana",
       "price": 35000,
-      "url": "https://tarancenter.com/product/볼리비안-핑크-ex-차코나-유체-acanthoscurria-chacoana/1200/category/51/display/1/"
+      "url": "https://tarancenter.com/product/볼리비안-핑크-ex-차코나-유체-acanthoscurria-chacoana/1200/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -18627,7 +18541,8 @@
       "channel": "자사몰",
       "name": "짐바브웨 그레이 바분 유체 / Ceratogyrus meridionalis",
       "price": 15000,
-      "url": "https://tarancenter.com/product/짐바브웨-그레이-바분-유체-ceratogyrus-meridionalis/1301/category/51/display/1/"
+      "url": "https://tarancenter.com/product/짐바브웨-그레이-바분-유체-ceratogyrus-meridionalis/1301/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -19132,9 +19047,21 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "킹바분 유체 (대사이즈 크기옵션선택) / Pelinobius muticus",
-      "price": 15000,
-      "url": "https://tarancenter.com/product/킹바분-유체-대사이즈-크기옵션선택-pelinobius-muticus/880/category/51/display/1/"
+      "name": "킹바분 유체 (대) / Pelinobius muticus",
+      "price": 30000,
+      "url": "https://tarancenter.com/product/킹바분-유체-대-pelinobius-muticus/880/category/51/display/1/",
+      "prev": 15000,
+      "changed_on": "2026-12-08",
+      "hist": [
+        [
+          "2026-06-02",
+          15000
+        ],
+        [
+          "2026-12-08",
+          30000
+        ]
+      ]
     },
     {
       "vendor": "타란센터",
@@ -19195,7 +19122,8 @@
       "channel": "자사몰",
       "name": "타이제브라 \"DCF\" 유체 / Melopoeus albostriatus \"DCF\"",
       "price": 20000,
-      "url": "https://tarancenter.com/product/타이제브라-dcf-유체-melopoeus-albostriatus-dcf/837/category/51/display/1/"
+      "url": "https://tarancenter.com/product/타이제브라-dcf-유체-melopoeus-albostriatus-dcf/837/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -20011,7 +19939,8 @@
       "channel": "자사몰",
       "name": "포트홀 바분 유체 / Pterinopelma lugardi",
       "price": 10000,
-      "url": "https://tarancenter.com/product/포트홀-바분-유체-pterinopelma-lugardi/1043/category/51/display/1/"
+      "url": "https://tarancenter.com/product/포트홀-바분-유체-pterinopelma-lugardi/1043/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
