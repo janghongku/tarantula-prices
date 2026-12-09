@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T22:54:00",
+  "updated_at": "2026-12-09T08:55:06",
   "channels": {
-    "자사몰": "2026-12-08T22:54:00",
+    "자사몰": "2026-12-09T08:55:06",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -10996,8 +10996,7 @@
       "channel": "자사몰",
       "name": "블론디 골리앗 버드이터 / 유체 *일반택배 불가상품",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체-일반택배-불가상품/2128/category/24/display/1/",
-      "soldout": true
+      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체-일반택배-불가상품/2128/category/24/display/1/"
     },
     {
       "vendor": "거미랑",
@@ -12895,7 +12894,8 @@
       "channel": "자사몰",
       "name": "코스타리칸 레드렉 \"라고 데 카키\" 다크 폼 / 유체",
       "price": 165000,
-      "url": "https://theraphosidae.co.kr/product/코스타리칸-레드렉-라고-데-카키-다크-폼-유체/1969/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/코스타리칸-레드렉-라고-데-카키-다크-폼-유체/1969/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -14225,7 +14225,8 @@
       "channel": "자사몰",
       "name": "팜포베테우스 spec. \"노파\" / 유체",
       "price": 75000,
-      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-노파-유체/1967/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-노파-유체/1967/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -14398,7 +14399,8 @@
       "channel": "자사몰",
       "name": "팜포베테우스 spec. \"산토 도밍고\" 골리앗 (산토도밍고 산지) / 유체",
       "price": 75000,
-      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-산토-도밍고-골리앗-산토도밍고-산지-유체/1838/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-산토-도밍고-골리앗-산토도밍고-산지-유체/1838/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -14605,7 +14607,8 @@
       "channel": "자사몰",
       "name": "팜포베테우스 spec. \"투칸\" / 유체",
       "price": 75000,
-      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-투칸-유체/1968/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-투칸-유체/1968/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -16440,6 +16443,14 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
+      "name": "매그너스 어스 타이거 20cm+ 암컷 성체 / Omothymus Sp. \"Magnus\"",
+      "price": 400000,
+      "url": "https://tarancenter.com/product/매그너스-어스-타이거-20cm-암컷-성체-omothymus-sp-magnus/1761/category/51/display/1/",
+      "soldout": true
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
       "name": "매그너스 어스 타이거 유체 / Omothymus Sp. \"Magnus\"",
       "price": 35000,
       "url": "https://tarancenter.com/product/매그너스-어스-타이거-유체-omothymus-sp-magnus/1440/category/51/display/1/",
@@ -18192,6 +18203,13 @@
       "price": 4000,
       "url": "https://tarancenter.com/product/오너멘탈-바분-유체-heteroscodra-maculata/103/category/51/display/1/",
       "soldout": true
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "오렌지 프린지드 \"발릭파판\" 암컷 13cm+ 준성체 / Melopoeus doriae \"Balikpapan\"",
+      "price": 75000,
+      "url": "https://tarancenter.com/product/오렌지-프린지드-발릭파판-암컷-13cm-준성체-melopoeus-doriae-balikpapan/1760/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
