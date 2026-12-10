@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T08:55:06",
+  "updated_at": "2026-12-10T02:04:12",
   "channels": {
-    "자사몰": "2026-12-09T08:55:06",
+    "자사몰": "2026-12-10T02:04:12",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -10996,7 +10996,8 @@
       "channel": "자사몰",
       "name": "블론디 골리앗 버드이터 / 유체 *일반택배 불가상품",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체-일반택배-불가상품/2128/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/블론디-골리앗-버드이터-유체-일반택배-불가상품/2128/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -12105,7 +12106,8 @@
       "channel": "자사몰",
       "name": "에베렛티 타이거 / 유체",
       "price": 35000,
-      "url": "https://theraphosidae.co.kr/product/에베렛티-타이거-유체/1948/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/에베렛티-타이거-유체/1948/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -14218,7 +14220,8 @@
       "channel": "자사몰",
       "name": "팜포베테우스 spec. \"네바도\" / 유체",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-네바도-유체/1970/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/팜포베테우스-spec-네바도-유체/1970/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -16668,7 +16671,8 @@
       "channel": "자사몰",
       "name": "바크마 어스타이거 준성체 11cm / Melopoeus Sp. \"Bach ma\"",
       "price": 60000,
-      "url": "https://tarancenter.com/product/바크마-어스타이거-준성체-11cm-melopoeus-sp-bach-ma/1741/category/51/display/1/"
+      "url": "https://tarancenter.com/product/바크마-어스타이거-준성체-11cm-melopoeus-sp-bach-ma/1741/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
