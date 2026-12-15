@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T03:00:20",
+  "updated_at": "2026-12-15T09:16:31",
   "channels": {
-    "자사몰": "2026-12-14T03:00:20",
+    "자사몰": "2026-12-15T09:16:31",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -17426,6 +17426,13 @@
       "name": "사우스 타일랜드 블루 아성체 암수 한쌍 / Chilobrachys Sp. \"South thailand BLUE\"",
       "price": 120000,
       "url": "https://tarancenter.com/product/사우스-타일랜드-블루-아성체-암수-한쌍-chilobrachys-sp-south-thailand-blue/1461/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "사우스 타일랜드 블루 유체 / Chilobrachys Sp. \"South thailand BLUE\"",
+      "price": 18000,
+      "url": "https://tarancenter.com/product/사우스-타일랜드-블루-유체-chilobrachys-sp-south-thailand-blue/1765/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
