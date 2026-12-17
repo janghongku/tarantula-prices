@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T04:09:05",
+  "updated_at": "2026-12-17T17:29:26",
   "channels": {
-    "자사몰": "2026-12-17T04:09:05",
+    "자사몰": "2026-12-17T17:29:26",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -19149,6 +19149,13 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
+      "name": "타이제브라 DCF 성체급 11cm+ / Melopoeus albostriatus \"DCF\"",
+      "price": 40000,
+      "url": "https://tarancenter.com/product/타이제브라-dcf-성체급-11cm-melopoeus-albostriatus-dcf/1768/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
       "name": "타이제브라 \"DCF\" 유체 / Melopoeus albostriatus \"DCF\"",
       "price": 20000,
       "url": "https://tarancenter.com/product/타이제브라-dcf-유체-melopoeus-albostriatus-dcf/837/category/51/display/1/",
@@ -19160,6 +19167,13 @@
       "name": "타이제브라 '나콘 라차시마' 준성체 암컷 (12cm+) / Melopoeus albostriatus 'Nakhon Ratchasima'",
       "price": 50000,
       "url": "https://tarancenter.com/product/타이제브라-나콘-라차시마-준성체-암컷-12cm-melopoeus-albostriatus-nakhon-ratchasima/1402/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "타이제브라 노멀 유체 (대)~아성체급 / Melopoeus albostriatus",
+      "price": 12000,
+      "url": "https://tarancenter.com/product/타이제브라-노멀-유체-대아성체급-melopoeus-albostriatus/1770/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -19191,6 +19205,13 @@
       "price": 60000,
       "url": "https://tarancenter.com/product/타이타이거-암컷-준성체-10cm-melopoeus-cf-longipes/1742/category/51/display/1/",
       "soldout": true
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "타이타이거 유체 (대) ~ 아성체급 / Melopoeus cf. \"Longipes\"",
+      "price": 15000,
+      "url": "https://tarancenter.com/product/타이타이거-유체-대-아성체급-melopoeus-cf-longipes/1769/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -19787,6 +19808,13 @@
       "name": "퍼플 타이제브라 유체 / Melopoeus albostriatus 'Purple'",
       "price": 15000,
       "url": "https://tarancenter.com/product/퍼플-타이제브라-유체-melopoeus-albostriatus-purple/1477/category/51/display/1/"
+    },
+    {
+      "vendor": "타란센터",
+      "channel": "자사몰",
+      "name": "퍼플제브라 암컷 준성체 7cm+ / Melopoeus albostriatus 'Purple'",
+      "price": 45000,
+      "url": "https://tarancenter.com/product/퍼플제브라-암컷-준성체-7cm-melopoeus-albostriatus-purple/1773/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -21553,7 +21581,8 @@
       "channel": "자사몰",
       "name": "스켈레톤 유체  [※일반택배 불가]",
       "price": 50000,
-      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가/212/category/66/display/1/"
+      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가/212/category/66/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
