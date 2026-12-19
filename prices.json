@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T03:25:47",
+  "updated_at": "2026-12-19T16:21:15",
   "channels": {
-    "자사몰": "2026-12-19T03:25:47",
+    "자사몰": "2026-12-19T16:21:15",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -9707,7 +9707,8 @@
       "channel": "자사몰",
       "name": "람프로펠마 녹스 / 준성체+(12~14cm+-)",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/람프로펠마-녹스-준성체1214cm/2063/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/람프로펠마-녹스-준성체1214cm/2063/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -9952,7 +9953,8 @@
       "channel": "자사몰",
       "name": "리오그란데 골드 (텍사스) / 유체",
       "price": 65000,
-      "url": "https://theraphosidae.co.kr/product/리오그란데-골드-텍사스-유체/1516/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/리오그란데-골드-텍사스-유체/1516/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -10137,7 +10139,8 @@
       "channel": "자사몰",
       "name": "말레이시안 어스타이거 / 유체",
       "price": 25000,
-      "url": "https://theraphosidae.co.kr/product/말레이시안-어스타이거-유체/1188/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/말레이시안-어스타이거-유체/1188/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -10365,7 +10368,8 @@
       "channel": "자사몰",
       "name": "바크마 타이거 / 유체",
       "price": 8000,
-      "url": "https://theraphosidae.co.kr/product/바크마-타이거-유체/2048/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/바크마-타이거-유체/2048/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -10505,6 +10509,7 @@
       "name": "베트남 실버 / 유체",
       "price": 10000,
       "url": "https://theraphosidae.co.kr/product/베트남-실버-유체/1346/category/24/display/1/",
+      "soldout": true,
       "prev": 12000,
       "changed_on": "2026-07-25",
       "hist": [
@@ -13511,7 +13516,8 @@
       "channel": "자사몰",
       "name": "킬로브라키스 spec. \"사이 욕\" / 유체",
       "price": 25000,
-      "url": "https://theraphosidae.co.kr/product/킬로브라키스-spec-사이-욕-유체/1888/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/킬로브라키스-spec-사이-욕-유체/1888/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -13604,7 +13610,8 @@
       "channel": "자사몰",
       "name": "타라포토 핑크토 / 유체 *1탈피 재입고 되었습니다.",
       "price": 45000,
-      "url": "https://theraphosidae.co.kr/product/타라포토-핑크토-유체-1탈피-재입고-되었습니다/2052/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/타라포토-핑크토-유체-1탈피-재입고-되었습니다/2052/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -13701,7 +13708,8 @@
       "channel": "자사몰",
       "name": "타이제브라 \"퍼플\" (ex.퍼플제브라) / 유체",
       "price": 15000,
-      "url": "https://theraphosidae.co.kr/product/타이제브라-퍼플-ex퍼플제브라-유체/1907/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/타이제브라-퍼플-ex퍼플제브라-유체/1907/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -13878,7 +13886,8 @@
       "channel": "자사몰",
       "name": "튀포클라이나 카파덴시스 (ex.이브, 라포사) / 미구분.아성체(2cm+)",
       "price": 950000,
-      "url": "https://theraphosidae.co.kr/product/튀포클라이나-카파덴시스-ex이브-라포사-미구분아성체2cm/1980/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/튀포클라이나-카파덴시스-ex이브-라포사-미구분아성체2cm/1980/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -14754,7 +14763,8 @@
       "channel": "자사몰",
       "name": "팜포베테우스 웨르돌라가 / 유체",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/팜포베테우스-웨르돌라가-유체/2144/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/팜포베테우스-웨르돌라가-유체/2144/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -15089,7 +15099,8 @@
       "channel": "자사몰",
       "name": "포트홀 바분 / 유체(대)",
       "price": 18000,
-      "url": "https://theraphosidae.co.kr/product/포트홀-바분-유체대/1302/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/포트홀-바분-유체대/1302/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -21245,13 +21256,6 @@
       "name": "브라예리 바분",
       "price": 55000,
       "url": "https://tarantulakorea.com/product/브라예리-바분/638/category/66/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "브라질리안 쥬얼 유체",
-      "price": 140000,
-      "url": "https://tarantulakorea.com/product/브라질리안-쥬얼-유체/436/category/67/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
