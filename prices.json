@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T03:05:49",
+  "updated_at": "2026-12-20T16:36:40",
   "channels": {
-    "자사몰": "2026-12-20T03:05:49",
+    "자사몰": "2026-12-20T16:36:40",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -16436,8 +16436,7 @@
       "channel": "자사몰",
       "name": "말레이시안 어스 타이거 유체 / Omothymus schioedtei",
       "price": 25000,
-      "url": "https://tarancenter.com/product/말레이시안-어스-타이거-유체-omothymus-schioedtei/1397/category/51/display/1/",
-      "soldout": true
+      "url": "https://tarancenter.com/product/말레이시안-어스-타이거-유체-omothymus-schioedtei/1397/category/51/display/1/"
     },
     {
       "vendor": "타란센터",
@@ -21009,7 +21008,8 @@
       "channel": "자사몰",
       "name": "메탈릭 핑크토 유체",
       "price": 25000,
-      "url": "https://tarantulakorea.com/product/메탈릭-핑크토-유체/217/category/67/display/1/"
+      "url": "https://tarantulakorea.com/product/메탈릭-핑크토-유체/217/category/67/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -21524,25 +21524,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "소코트라 블루바분 유체",
-      "price": 15000,
-      "url": "https://tarantulakorea.com/product/소코트라-블루바분-유체/160/category/66/display/1/",
-      "prev": 18000,
-      "changed_on": "2026-08-04",
-      "hist": [
-        [
-          "2026-06-02",
-          18000
-        ],
-        [
-          "2026-08-04",
-          15000
-        ]
-      ]
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "수랏타니 타이거 유체",
       "price": 18000,
       "url": "https://tarantulakorea.com/product/수랏타니-타이거-유체/102/category/66/display/1/"
@@ -21821,15 +21802,39 @@
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
       "name": "어셈 OCF [오렌지/우잠바라] 유체",
-      "price": 3000,
-      "url": "https://tarantulakorea.com/product/어셈-ocf-오렌지우잠바라-유체/124/category/66/display/1/"
+      "price": 4000,
+      "url": "https://tarantulakorea.com/product/어셈-ocf-오렌지우잠바라-유체/124/category/66/display/1/",
+      "prev": 3000,
+      "changed_on": "2026-12-20",
+      "hist": [
+        [
+          "2026-06-02",
+          3000
+        ],
+        [
+          "2026-12-20",
+          4000
+        ]
+      ]
     },
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
       "name": "어셈 RCF [레드폼] 유체",
-      "price": 3000,
-      "url": "https://tarantulakorea.com/product/어셈-rcf-레드폼-유체/336/category/66/display/1/"
+      "price": 4000,
+      "url": "https://tarantulakorea.com/product/어셈-rcf-레드폼-유체/336/category/66/display/1/",
+      "prev": 3000,
+      "changed_on": "2026-12-20",
+      "hist": [
+        [
+          "2026-06-02",
+          3000
+        ],
+        [
+          "2026-12-20",
+          4000
+        ]
+      ]
     },
     {
       "vendor": "타란툴라코리아",
@@ -22061,8 +22066,20 @@
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
       "name": "자이언트 골덴니 유체",
-      "price": 3000,
-      "url": "https://tarantulakorea.com/product/자이언트-골덴니-유체/118/category/24/display/1/"
+      "price": 5000,
+      "url": "https://tarantulakorea.com/product/자이언트-골덴니-유체/118/category/24/display/1/",
+      "prev": 3000,
+      "changed_on": "2026-12-20",
+      "hist": [
+        [
+          "2026-06-02",
+          3000
+        ],
+        [
+          "2026-12-20",
+          5000
+        ]
+      ]
     },
     {
       "vendor": "타란툴라코리아",
