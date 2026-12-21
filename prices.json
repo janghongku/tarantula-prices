@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T03:28:30",
+  "updated_at": "2026-12-21T20:39:54",
   "channels": {
-    "자사몰": "2026-12-21T03:28:30",
+    "자사몰": "2026-12-21T20:39:54",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -15725,14 +15725,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "골든 어스 타이거 (반출:빈투언) 유체 (대) / Cyriopagopus Cf. schmidti \"Binh thuan\"",
-      "price": 40000,
-      "url": "https://tarancenter.com/product/골든-어스-타이거-반출빈투언-유체-대-cyriopagopus-cf-schmidti-binh-thuan/626/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "골든 어스 타이거 \"케방\" 유체 / Cyriopagopus Cf. schmidti \"ke bang\"",
       "price": 20000,
       "url": "https://tarancenter.com/product/골든-어스-타이거-케방-유체-cyriopagopus-cf-schmidti-ke-bang/1023/category/51/display/1/",
@@ -15805,14 +15797,6 @@
       "name": "과테말라 타이거럼프 10cm 암컷 / Davus pentaloris",
       "price": 60000,
       "url": "https://tarancenter.com/product/과테말라-타이거럼프-10cm-암컷-davus-pentaloris/1438/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "과테말라 타이거럼프 아성체 한쌍 (암컷단품만 가능) / Davus pentaloris",
-      "price": 30000,
-      "url": "https://tarancenter.com/product/과테말라-타이거럼프-아성체-한쌍-암컷단품만-가능-davus-pentaloris/312/category/51/display/1/",
       "soldout": true
     },
     {
@@ -16922,14 +16906,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "벤듈라 어스 타이거 유체 (대)~아성체(소) 암수한쌍 / Ornithoctoninae Sp. \"Vendula\"",
-      "price": 80000,
-      "url": "https://tarancenter.com/product/벤듈라-어스-타이거-유체-대아성체소-암수한쌍-ornithoctoninae-sp-vendula/621/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "벨루티나 핑크토 유체 (대) / Avicularia velutina",
       "price": 80000,
       "url": "https://tarancenter.com/product/벨루티나-핑크토-유체-대-avicularia-velutina/668/category/51/display/1/",
@@ -17094,14 +17070,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "브라질리안 드워프 브론즈 유체 (대) / Dolichothele exilis",
-      "price": 15000,
-      "url": "https://tarancenter.com/product/브라질리안-드워프-브론즈-유체-대-dolichothele-exilis/478/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "브라질리안 레드헤드 10cm 암컷 성체 / Bumba horrida",
       "price": 50000,
       "url": "https://tarancenter.com/product/브라질리안-레드헤드-10cm-암컷-성체-bumba-horrida/1061/category/51/display/1/",
@@ -17185,14 +17153,6 @@
       "name": "브라질리안 블랙 준성체 암수 한쌍 (암컷14cm/수컷 7cm) / Grammostola pulchra",
       "price": 250000,
       "url": "https://tarancenter.com/product/브라질리안-블랙-준성체-암수-한쌍-암컷14cm수컷-7cm-grammostola-pulchra/1533/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "브라질리안 블랙앤화이트 유체(대) / Nhandu coloratovillosus",
-      "price": 23000,
-      "url": "https://tarancenter.com/product/브라질리안-블랙앤화이트-유체대-nhandu-coloratovillosus/393/category/51/display/1/",
       "soldout": true
     },
     {
@@ -17804,14 +17764,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "싱가폴 블루 유체 / Omothymus violaceopes",
-      "price": 25000,
-      "url": "https://tarancenter.com/product/싱가폴-블루-유체-omothymus-violaceopes/628/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "썬타이거 암컷 준성체 초 10cm+ / Psalmopoeus irminia",
       "price": 60000,
       "url": "https://tarancenter.com/product/썬타이거-암컷-준성체-초-10cm-psalmopoeus-irminia/1574/category/51/display/1/",
@@ -17964,14 +17916,6 @@
       "name": "아포노펠마 블루제브라 6.5cm 암수 한쌍 / Aphonopelma seemanni \"Blue\"",
       "price": 100000,
       "url": "https://tarancenter.com/product/아포노펠마-블루제브라-65cm-암수-한쌍-aphonopelma-seemanni-blue/1245/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "아프리칸 혼드 바분 3cm+ 암,수한쌍 (암컷 단품 가능) / Ceratogyrus darlingi Pair",
-      "price": 30000,
-      "url": "https://tarancenter.com/product/아프리칸-혼드-바분-3cm-암수한쌍-암컷-단품-가능-ceratogyrus-darlingi-pair/655/category/51/display/1/",
       "soldout": true
     },
     {
@@ -18301,14 +18245,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "오르프내쿠스 Sp. \"퀘존 블루\" 아성체 (소) / Orphnaecus Sp. \"Quezon blue\"",
-      "price": 30000,
-      "url": "https://tarancenter.com/product/오르프내쿠스-sp-퀘존-블루-아성체-소-orphnaecus-sp-quezon-blue/450/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "욕돈 타이거 유체 / Ornithoctoninae Sp. \"Yok don\"",
       "price": 40000,
       "url": "https://tarancenter.com/product/욕돈-타이거-유체-ornithoctoninae-sp-yok-don/1299/category/51/display/1/",
@@ -18485,14 +18421,6 @@
       "name": "자이언트 그린 핑크토 유체 / Avicularia Sp. \"Kwitara river\"",
       "price": 30000,
       "url": "https://tarancenter.com/product/자이언트-그린-핑크토-유체-avicularia-sp-kwitara-river/787/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "자이언트 블론디 아성체 (소) / Nhandu tripepii",
-      "price": 20000,
-      "url": "https://tarancenter.com/product/자이언트-블론디-아성체-소-nhandu-tripepii/644/category/51/display/1/",
       "soldout": true
     },
     {
@@ -19151,14 +19079,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "타이 타이거 \"캄보디아\" 아성체 암컷 / Cyriopagopus longipes \"Cambodia\"",
-      "price": 60000,
-      "url": "https://tarancenter.com/product/타이-타이거-캄보디아-아성체-암컷-cyriopagopus-longipes-cambodia/642/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "타이제브라 DCF 성체급 11cm+ / Melopoeus albostriatus \"DCF\"",
       "price": 40000,
       "url": "https://tarancenter.com/product/타이제브라-dcf-성체급-11cm-melopoeus-albostriatus-dcf/1768/category/51/display/1/"
@@ -19397,14 +19317,6 @@
       "name": "티그리스 오너멘탈 유체 / Poecilotheria tigrinawesseli",
       "price": 35000,
       "url": "https://tarancenter.com/product/티그리스-오너멘탈-유체-poecilotheria-tigrinawesseli/1049/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "파나마 블론디 유체 (대) / Psalmopoeus pulcher",
-      "price": 25000,
-      "url": "https://tarancenter.com/product/파나마-블론디-유체-대-psalmopoeus-pulcher/517/category/51/display/1/",
       "soldout": true
     },
     {
@@ -20016,14 +19928,6 @@
     {
       "vendor": "타란센터",
       "channel": "자사몰",
-      "name": "폽프라 블루 어스 타이거 4cm+ 유체(대) / Cyriopagopus Cf. longipes \"Phop phra\"",
-      "price": 30000,
-      "url": "https://tarancenter.com/product/폽프라-블루-어스-타이거-4cm-유체대-cyriopagopus-cf-longipes-phop-phra/605/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
       "name": "푸에르토리칸 핑크토 유체 / Caribena laeta",
       "price": 25000,
       "url": "https://tarancenter.com/product/푸에르토리칸-핑크토-유체-caribena-laeta/780/category/51/display/1/",
@@ -20384,14 +20288,6 @@
       "name": "후아히니 버드이터 유체 / Chilobrachys huahini",
       "price": 5000,
       "url": "https://tarancenter.com/product/후아히니-버드이터-유체-chilobrachys-huahini/1288/category/51/display/1/",
-      "soldout": true
-    },
-    {
-      "vendor": "타란센터",
-      "channel": "자사몰",
-      "name": "히말라야나 뷰티 유체 (대) / Haplocosmia himalayana",
-      "price": 25000,
-      "url": "https://tarancenter.com/product/히말라야나-뷰티-유체-대-haplocosmia-himalayana/101/category/51/display/1/",
       "soldout": true
     },
     {
