@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T04:26:35",
+  "updated_at": "2026-12-24T18:08:52",
   "channels": {
-    "자사몰": "2026-12-24T04:26:35",
+    "자사몰": "2026-12-24T18:08:52",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -21012,6 +21012,25 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
+      "name": "버간디 골리앗 유체",
+      "price": 95000,
+      "url": "https://tarantulakorea.com/product/버간디-골리앗-유체/323/category/24/display/1/",
+      "prev": 90000,
+      "changed_on": "2026-12-24",
+      "hist": [
+        [
+          "2026-06-02",
+          90000
+        ],
+        [
+          "2026-12-24",
+          95000
+        ]
+      ]
+    },
+    {
+      "vendor": "타란툴라코리아",
+      "channel": "자사몰",
       "name": "버마초코 브라운 유체",
       "price": 9000,
       "url": "https://tarantulakorea.com/product/버마초코-브라운-유체/270/category/24/display/1/"
@@ -21637,6 +21656,25 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
+      "name": "안틸레스 핑크토 유체  [※일반택배 불가]",
+      "price": 15000,
+      "url": "https://tarantulakorea.com/product/안틸레스-핑크토-유체-일반택배-불가/123/category/67/display/1/",
+      "prev": 10000,
+      "changed_on": "2026-12-24",
+      "hist": [
+        [
+          "2026-06-02",
+          10000
+        ],
+        [
+          "2026-12-24",
+          15000
+        ]
+      ]
+    },
+    {
+      "vendor": "타란툴라코리아",
+      "channel": "자사몰",
       "name": "알라딘 유체",
       "price": 30000,
       "url": "https://tarantulakorea.com/product/알라딘-유체/697/category/24/display/1/"
@@ -21741,6 +21779,13 @@
       "name": "에콰도르 드워프 유체",
       "price": 20000,
       "url": "https://tarantulakorea.com/product/에콰도르-드워프-유체/403/category/24/display/1/"
+    },
+    {
+      "vendor": "타란툴라코리아",
+      "channel": "자사몰",
+      "name": "에콰도리안 퍼플 핑크토 유체  [※일반택배 불가]",
+      "price": 35000,
+      "url": "https://tarantulakorea.com/product/에콰도리안-퍼플-핑크토-유체-일반택배-불가/157/category/67/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
@@ -21965,6 +22010,13 @@
           5000
         ]
       ]
+    },
+    {
+      "vendor": "타란툴라코리아",
+      "channel": "자사몰",
+      "name": "자이언트 화이트니 유체",
+      "price": 12000,
+      "url": "https://tarantulakorea.com/product/자이언트-화이트니-유체/132/category/24/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
