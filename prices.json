@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T17:40:26",
+  "updated_at": "2026-12-28T04:09:36",
   "channels": {
-    "자사몰": "2026-12-27T17:40:26",
+    "자사몰": "2026-12-28T04:09:36",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -9583,7 +9583,8 @@
       "channel": "자사몰",
       "name": "다크 어스타이거 (ex.크라찬) / 준성체+(15~18cm+).암컷",
       "price": 50000,
-      "url": "https://theraphosidae.co.kr/product/다크-어스타이거-ex크라찬-준성체1518cm암컷/2011/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/다크-어스타이거-ex크라찬-준성체1518cm암컷/2011/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -10170,7 +10171,8 @@
       "channel": "자사몰",
       "name": "말레이시안 퍼플피머 / 준성체+",
       "price": 250000,
-      "url": "https://theraphosidae.co.kr/product/말레이시안-퍼플피머-준성체/913/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/말레이시안-퍼플피머-준성체/913/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -12815,7 +12817,8 @@
       "channel": "자사몰",
       "name": "코레미옥네미스 cf.코타카나 / 12cm+-.암컷",
       "price": 95000,
-      "url": "https://theraphosidae.co.kr/product/코레미옥네미스-cf코타카나-12cm-암컷/1274/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/코레미옥네미스-cf코타카나-12cm-암컷/1274/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -12852,7 +12855,8 @@
       "channel": "자사몰",
       "name": "코발트 블루 / 준성체(12~15cm+-).암컷",
       "price": 50000,
-      "url": "https://theraphosidae.co.kr/product/코발트-블루-준성체1215cm-암컷/1337/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/코발트-블루-준성체1215cm-암컷/1337/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
@@ -13667,7 +13671,8 @@
       "channel": "자사몰",
       "name": "타이제브라 \"나콘 랏차시마\" / 준성체+.암컷",
       "price": 50000,
-      "url": "https://theraphosidae.co.kr/product/타이제브라-나콘-랏차시마-준성체암컷/1831/category/24/display/1/"
+      "url": "https://theraphosidae.co.kr/product/타이제브라-나콘-랏차시마-준성체암컷/1831/category/24/display/1/",
+      "soldout": true
     },
     {
       "vendor": "거미랑",
