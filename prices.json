@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T05:29:54",
+  "updated_at": "2026-12-29T19:28:57",
   "channels": {
-    "자사몰": "2026-12-29T05:29:54",
+    "자사몰": "2026-12-29T19:28:57",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -19075,7 +19075,8 @@
       "channel": "자사몰",
       "name": "타이제브라 DCF 성체급 11cm+ / Melopoeus albostriatus \"DCF\"",
       "price": 40000,
-      "url": "https://tarancenter.com/product/타이제브라-dcf-성체급-11cm-melopoeus-albostriatus-dcf/1768/category/51/display/1/"
+      "url": "https://tarancenter.com/product/타이제브라-dcf-성체급-11cm-melopoeus-albostriatus-dcf/1768/category/51/display/1/",
+      "soldout": true
     },
     {
       "vendor": "타란센터",
@@ -20898,8 +20899,7 @@
       "channel": "자사몰",
       "name": "메탈릭 핑크토 유체",
       "price": 25000,
-      "url": "https://tarantulakorea.com/product/메탈릭-핑크토-유체/217/category/67/display/1/",
-      "soldout": true
+      "url": "https://tarantulakorea.com/product/메탈릭-핑크토-유체/217/category/67/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
@@ -21661,9 +21661,9 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "안틸레스 핑크토 유체  [※일반택배 불가]",
+      "name": "안틸레스 핑크토 유체",
       "price": 15000,
-      "url": "https://tarantulakorea.com/product/안틸레스-핑크토-유체-일반택배-불가/123/category/67/display/1/",
+      "url": "https://tarantulakorea.com/product/안틸레스-핑크토-유체/123/category/67/display/1/",
       "prev": 10000,
       "changed_on": "2026-12-24",
       "hist": [
@@ -21788,9 +21788,9 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "에콰도리안 퍼플 핑크토 유체  [※일반택배 불가]",
+      "name": "에콰도리안 퍼플 핑크토 유체",
       "price": 35000,
-      "url": "https://tarantulakorea.com/product/에콰도리안-퍼플-핑크토-유체-일반택배-불가/157/category/67/display/1/"
+      "url": "https://tarantulakorea.com/product/에콰도리안-퍼플-핑크토-유체/157/category/67/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
@@ -21935,10 +21935,9 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "이매니즈 '롱헤어 타입' 유체  [12월말 재입고 예정]",
+      "name": "이매니즈 '롱헤어 타입' 유체",
       "price": 80000,
-      "url": "https://tarantulakorea.com/product/이매니즈-롱헤어-타입-유체-12월말-재입고-예정/536/category/24/display/1/",
-      "soldout": true
+      "url": "https://tarantulakorea.com/product/이매니즈-롱헤어-타입-유체/536/category/24/display/1/"
     },
     {
       "vendor": "타란툴라코리아",
@@ -22348,9 +22347,20 @@
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
       "name": "크세 테네브리스 유체",
-      "price": 95000,
+      "price": 90000,
       "url": "https://tarantulakorea.com/product/크세-테네브리스-유체/261/category/24/display/1/",
-      "soldout": true
+      "prev": 95000,
+      "changed_on": "2026-12-29",
+      "hist": [
+        [
+          "2026-06-02",
+          95000
+        ],
+        [
+          "2026-12-29",
+          90000
+        ]
+      ]
     },
     {
       "vendor": "타란툴라코리아",
