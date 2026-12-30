@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T19:28:57",
+  "updated_at": "2026-12-30T04:28:19",
   "channels": {
-    "자사몰": "2026-12-29T19:28:57",
+    "자사몰": "2026-12-30T04:28:19",
     "네이버": "2026-08-06T20:07:38"
   },
   "products": [
@@ -20746,26 +20746,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "렛서블루 M라인 유체",
-      "price": 140000,
-      "url": "https://tarantulakorea.com/product/렛서블루-m라인-유체/226/category/24/display/1/",
-      "soldout": true,
-      "prev": 130000,
-      "changed_on": "2026-09-29",
-      "hist": [
-        [
-          "2026-06-23",
-          130000
-        ],
-        [
-          "2026-09-29",
-          140000
-        ]
-      ]
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "로부스텀 타이거 \"프레이저힐\" 유체",
       "price": 40000,
       "url": "https://tarantulakorea.com/product/로부스텀-타이거-프레이저힐-유체/220/category/66/display/1/"
@@ -20994,25 +20974,6 @@
       "name": "발파라이소 자이언트 브론즈 유체",
       "price": 96000,
       "url": "https://tarantulakorea.com/product/발파라이소-자이언트-브론즈-유체/748/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "발할라 타이거 유체",
-      "price": 35000,
-      "url": "https://tarantulakorea.com/product/발할라-타이거-유체/504/category/67/display/1/",
-      "prev": 65000,
-      "changed_on": "2026-08-04",
-      "hist": [
-        [
-          "2026-06-02",
-          65000
-        ],
-        [
-          "2026-08-04",
-          35000
-        ]
-      ]
     },
     {
       "vendor": "타란툴라코리아",
@@ -21259,25 +21220,6 @@
     {
       "vendor": "타란툴라코리아",
       "channel": "자사몰",
-      "name": "블루보틀 유체 대",
-      "price": 55000,
-      "url": "https://tarantulakorea.com/product/블루보틀-유체-대/409/category/24/display/1/",
-      "prev": 45000,
-      "changed_on": "2026-08-22",
-      "hist": [
-        [
-          "2026-06-02",
-          45000
-        ],
-        [
-          "2026-08-22",
-          55000
-        ]
-      ]
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
       "name": "블루제브라 '니카라과' 유체",
       "price": 25000,
       "url": "https://tarantulakorea.com/product/블루제브라-니카라과-유체/452/category/24/display/1/"
@@ -21469,14 +21411,6 @@
           8000
         ]
       ]
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "스켈레톤 유체  [※일반택배 불가]",
-      "price": 50000,
-      "url": "https://tarantulakorea.com/product/스켈레톤-유체-일반택배-불가/212/category/66/display/1/",
-      "soldout": true
     },
     {
       "vendor": "타란툴라코리아",
@@ -22302,32 +22236,6 @@
       "name": "크세 메가스코플라 M라인 유체",
       "price": 180000,
       "url": "https://tarantulakorea.com/product/크세-메가스코플라-m라인-유체/376/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "크세 브라이트 FO2 유체",
-      "price": 140000,
-      "url": "https://tarantulakorea.com/product/크세-브라이트-fo2-유체/673/category/24/display/1/"
-    },
-    {
-      "vendor": "타란툴라코리아",
-      "channel": "자사몰",
-      "name": "크세 브라이트 M라인 유체",
-      "price": 140000,
-      "url": "https://tarantulakorea.com/product/크세-브라이트-m라인-유체/227/category/24/display/1/",
-      "prev": 150000,
-      "changed_on": "2026-08-22",
-      "hist": [
-        [
-          "2026-06-02",
-          150000
-        ],
-        [
-          "2026-08-22",
-          140000
-        ]
-      ]
     },
     {
       "vendor": "타란툴라코리아",
